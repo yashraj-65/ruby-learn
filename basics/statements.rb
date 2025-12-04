@@ -23,3 +23,32 @@ when age>=18 && age<=29
 else
     puts("invalid")
 end
+
+#loop
+5.times do |number|
+  puts "Alternative fact number #{number}"
+end
+
+=begin
+
+# Using a range directly
+for i in 1..5
+  puts i
+end
+
+#Using .each
+(1..5).each do |i|
+  puts i
+end
+
+#Using .times
+5.times do |i|
+  puts i + 1
+end
+
+#4. Using upto
+1.upto(5) do |i|
+  puts i
+end
+
+=end
