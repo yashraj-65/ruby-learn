@@ -1,0 +1,25 @@
+
+module Calculator
+
+    def calc(*args)
+        puts args.sum
+    end
+end
+
+class Sum
+    include Calculator
+    def initialize(*args)
+        args.each do |arg|
+            if arg.is_a?(Integer)
+                puts"integer"
+            elsif arg.is_a?(Float)
+                puts "Float"
+            else
+                puts"other"
+            end
+        end
+    end
+
+end
+obj1=Sum.new(2,3.23,4.0,true,nil,"wew",',',''," ")
+puts obj1.class
